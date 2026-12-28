@@ -13,7 +13,7 @@ With more predictors than observations, ordinary least squares does not work. Th
 
 ## What the script does
 
-The whole analysis is in `Project code 6.0.R`.
+The whole analysis is in `Lasso & Ridge code.R`.
 
 1. It loads the data and looks at the response and at how strongly the genes are correlated with each other.
 2. It does cross-validation with a function written for the project, `cross_validate`. glmnet makes 100 candidate values for lambda. Each fold is held out once, the model is fitted on the other folds, and the held-out fold is predicted. The lambda with the lowest cross-validation error is chosen. The function also saves the predictions and the genes the lasso selected in each fit.
