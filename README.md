@@ -49,12 +49,6 @@ On average a fit selected about 38 genes in the 5-fold cross-validation and abou
 
 The script sets a seed with `set.seed(2910)`, so the results are the same every time.
 
-## Where things come from
-
-* The data was provided by DSM (Switzerland) and was used by Bühlmann, Kalisch and Meier (2014).
-* The function `prediction_scores` is from lab 4 of the course and was written by the course teacher.
-* The methods follow the course books by Hastie, Tibshirani and Wainwright (2015) and Lederer (2022).
-
 ## References
 
 Bühlmann, P., Kalisch, M., & Meier, L. (2014). High-dimensional statistics with a view toward applications in biology. *Annual Review of Statistics and Its Application, 1*, 255-278.
