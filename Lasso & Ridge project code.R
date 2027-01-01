@@ -307,11 +307,6 @@ colMeans(results_5fold[, -1])
 range(results_5fold$diff)
 # Number of repeats where the lasso has the lower score
 sum(results_5fold$diff < 0)
-# Score difference of each repeat, with a line at zero
-plot(results_5fold$repeat_nr, results_5fold$diff)
-abline(h = 0)
-
-
 
 
 ################################################################################
