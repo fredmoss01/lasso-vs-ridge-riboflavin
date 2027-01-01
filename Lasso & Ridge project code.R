@@ -466,3 +466,7 @@ grid.table(gene_table)
 
 
 ###############################################################################
+
+### AI statement
+# AI was used in this project. 
+# AI helped with documentation clarification and with solving bugs when coding. 
